@@ -1,0 +1,12 @@
+{
+  "name": "destaque-dev",
+  "owner": { "name": "destaque-dev" },
+  "description": "Claude Code plugins of the destaque-dev organization.",
+  "plugins": [
+    {
+      "name": "destaque-rules",
+      "source": "./plugins/destaque-rules",
+      "description": "Loads the destaque-dev rules for coding agents into every Claude Code session opened in a destaque-dev repository."
+    }
+  ]
+}
