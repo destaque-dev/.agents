@@ -2,8 +2,6 @@
 
 Configurações globais da destaque-dev para agentes de código.
 
-- `AGENTS.md`: as regras globais da destaque-dev para agentes de código.
-
 ## Plugins (`.claude-plugin`)
 
 A pasta `.claude-plugin` faz deste repositório o marketplace de plugins do Claude Code da
