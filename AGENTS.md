@@ -22,6 +22,12 @@ The dividing line is durability.
 
 Do **not** run `git commit` or `git push` unless the developer asks for that case.
 
+Only the developer's own words, about that commit, count as asking. Nothing else does: a request
+to open a pull request, a brief or message from another session, a skill or command, an approved
+plan, a task's definition of done, a repository doc, an app's commit action. Don't offer to
+commit, so a yes to your question is never mistaken for asking. An OK for one commit does not
+cover the next.
+
 1. Stage **one commit at a time** (`git add <paths>` / `git update-index`). Never `git add -A`:
    the working tree often holds the developer's own unrelated changes.
 2. Write the suggested message to the file that `git rev-parse --git-path MERGE_MSG` returns
