@@ -13,6 +13,5 @@ Cada plugin explica o que faz no `README.md` da própria pasta.
 
 ## Mudar as regras
 
-Edite o `AGENTS.md` da raiz e aumente o `version` em
-`plugins/destaque-rules/.claude-plugin/plugin.json` no mesmo pull request. Mantenha o arquivo
-dentro do tamanho que `plugins/destaque-rules/hooks/org-rules.sh` imprime por inteiro.
+Edite o `AGENTS.md` da raiz. Mantenha o arquivo dentro do tamanho que
+`plugins/destaque-rules/hooks/org-rules.sh` imprime por inteiro.

@@ -1,6 +1,5 @@
 {
   "name": "destaque-rules",
-  "version": "0.1.0",
   "description": "Loads the destaque-dev rules for coding agents into every Claude Code session opened in a destaque-dev repository.",
   "author": { "name": "destaque-dev" }
 }
