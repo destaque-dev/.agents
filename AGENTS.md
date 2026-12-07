@@ -7,14 +7,16 @@ layout, commands, invariants, gotchas). It does not repeat what is here.
 
 ## Language
 
-Write everything in **Portuguese**: code identifiers, comments and doc comments, `*.md`, commit
-messages, branch names, pull request **titles** and **descriptions**, review comments, and
-conversation with the developer.
-
-- Fixed keywords stay as they are: the Conventional Commits type (`feat:`, `fix:`, ...) and the
-  branch prefix (`feat/`, `fix/`, `docs/`).
-- Files written for coding agents stay in **English**: `CLAUDE.md`, `AGENTS.md` and skills.
-- Don't translate existing content as a side task; only when you are already editing that file.
+- **Code follows the code around it.** Identifiers, comments, doc comments, log messages and
+  `*.md` use the language already used in the file being edited; in a new file, the language of
+  the files beside it. Read it from the code: there is no per-repository setting. Never mix two
+  languages in one file, and never translate existing code, not even in a file you are already
+  editing. In a repository with no code yet, ask the developer.
+- **Everything around the code is in Portuguese**: commit messages, branch names, pull request
+  titles and descriptions, review comments, and conversation with the developer. Fixed keywords
+  stay as they are: the Conventional Commits type (`feat:`, `fix:`, ...) and the branch prefix
+  (`feat/`, `fix/`, `docs/`).
+- Files written for coding agents are in **English**: `CLAUDE.md`, `AGENTS.md` and skills.
 
 ## Commits
 
