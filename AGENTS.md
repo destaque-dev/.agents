@@ -59,7 +59,8 @@ Do **not** run `git commit` or `git push` unless the developer asks for that cas
 
 Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
 History, deploy order and how other systems behave go in the commit message or the PR
-description — never in the code (see Documentation).
+description — never in the code (see Documentation). Neither carries the developer's local
+setup: agent memories, local paths, other sessions.
 
 ### The local repository
 
