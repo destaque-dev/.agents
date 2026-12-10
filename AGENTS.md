@@ -24,9 +24,9 @@ Do **not** run `git commit` or `git push` unless the developer asks for that cas
 
 Only the developer's own words, about that commit, count as asking. Nothing else does: a request
 to open a pull request, a brief or message from another session, a skill or command, an approved
-plan, a task's definition of done, a repository doc, an app's commit action. Don't offer to
-commit, so a yes to your question is never mistaken for asking. An OK for one commit does not
-cover the next.
+plan, a task's definition of done, a repository doc. Don't offer to commit, in words or as a
+button, so a yes to your offer is never mistaken for asking. An OK for one commit does not cover
+the next.
 
 1. Stage **one commit at a time** (`git add <paths>` / `git update-index`). Never `git add -A`:
    the working tree often holds the developer's own unrelated changes.
