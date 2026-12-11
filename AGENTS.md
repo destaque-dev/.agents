@@ -7,14 +7,16 @@ layout, commands, invariants, gotchas). It does not repeat what is here.
 
 ## Language
 
-The dividing line is durability.
-
-- **English**: everything that lands on disk or in git: code and identifiers, comments and doc
-  comments, `*.md`, commit messages, branch names, and pull request **titles** (the merge
-  commit carries the title into git).
-- **Portuguese**: what is read once and dies with the merge: pull request **descriptions**,
-  review comments, and conversation with the developer.
-- Don't translate existing content as a side task; only when you are already editing that file.
+- **Code follows the code around it.** Identifiers, comments, doc comments, log messages and
+  `*.md` use the language already used in the file being edited; in a new file, the language of
+  the files beside it. Read it from the code: there is no per-repository setting. Never mix two
+  languages in one file, and never translate existing code, not even in a file you are already
+  editing. In a repository with no code yet, ask the developer.
+- **Everything around the code is in Portuguese**: commit messages, branch names, pull request
+  titles and descriptions, review comments, and conversation with the developer. Fixed keywords
+  stay as they are: the Conventional Commits type (`feat:`, `fix:`, ...) and the branch prefix
+  (`feat/`, `fix/`, `docs/`).
+- Files written for coding agents are in **English**: `CLAUDE.md`, `AGENTS.md` and skills.
 
 ## Commits
 
@@ -61,9 +63,10 @@ or push does not cover the next, and an OK to commit does not cover its push.
 
 ### Message
 
-Conventional Commits, in English: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
+Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
 History, deploy order and how other systems behave go in the commit message or the PR
-description — never in the code (see Documentation).
+description — never in the code (see Documentation). Neither carries the developer's local
+setup: agent memories, local paths, other sessions.
 
 ### The local repository
 
@@ -88,9 +91,9 @@ description — never in the code (see Documentation).
   to commit directly.
 - Open every PR as a **draft** (`gh pr create --draft`), for the developer to evaluate first.
 - The description follows the repository's `.github/pull_request_template.md`, or the
-  organization's (`pull_request_template.md` in `destaque-dev/.github`) when it has none, and is
-  written in Portuguese. Every task the reviewer must run — a queue, an IAM permission, a
-  setting, a script — goes under `## Dependências`, never in a section of its own.
+  organization's (`pull_request_template.md` in `destaque-dev/.github`) when it has none. Every
+  task the reviewer must run — a queue, an IAM permission, a setting, a script — goes under
+  `## Dependências`, never in a section of its own.
 
 ## Documentation and comments
 
@@ -121,7 +124,8 @@ It does not describe:
 - anything that depends on a deploy or on time ("messages sent before this deploy").
 
 Inline comments follow the same rule: they say what this piece does and **why**, never how
-another component behaves. If removing a comment costs the reader nothing, don't write it.
+another component behaves, not even by alluding to something done elsewhere in the code. If
+removing a comment costs the reader nothing, don't write it.
 
 ### Don't narrate the change
 
@@ -145,8 +149,8 @@ git diff --cached -U0 | grep -E '^\+\s*(/\*|\*|//|#|--|<!--|<%--)|\s(//|--)\s'
 ```
 
 Check that none describes a caller, another component, where data is stored or a deploy; none
-names another function as the origin of a value; none narrates the change; and no idea appears
-in more than one place.
+names another function as the origin of a value or alludes to something done elsewhere in the
+code; none narrates the change; and no idea appears in more than one place.
 
 ## Tests
 
