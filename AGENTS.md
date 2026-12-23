@@ -90,6 +90,7 @@ setup: agent memories, local paths, other sessions.
   this, so this rule is the only guard. The exception is the developer asking, for that change,
   to commit directly.
 - Open every PR as a **draft** (`gh pr create --draft`), for the developer to evaluate first.
+  Never offer or use the app's "Create PR" button (`create_pr`).
 - The description follows the repository's `.github/pull_request_template.md`, or the
   organization's (`pull_request_template.md` in `destaque-dev/.github`) when it has none. Every
   task the reviewer must run — a queue, an IAM permission, a setting, a script — goes under
